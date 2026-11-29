@@ -19,7 +19,7 @@ p { margin: 0 0 1em; }
 :focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; border-radius: 4px; }
 .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .6rem 1rem; z-index: 99; }
 .skip:focus { left: 8px; top: 8px; }
-.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+.wrap { --gutter: 20px; max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .read { max-width: var(--read); margin: 0 auto; }
 .muted { color: var(--mute); }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .95em; }
@@ -41,10 +41,12 @@ p { margin: 0 0 1em; }
 }
 
 /* page head */
-.crumbs { font-size: .9rem; color: var(--mute); margin: 18px 0 0; }
+.crumbs { font-size: .9rem; color: var(--mute); margin: 18px auto 0; }
+/* Sibling of a padded .wrap whose title sits in a centered .read. Include both gutters so the text shares that column's left edge. */
+.crumbs-read { max-width: calc(var(--read) + (2 * var(--gutter, 20px))); }
 .crumbs a { color: var(--mute); }
 .byline { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--mute); font-size: .92rem; margin-bottom: 18px; }
-.byline a { color: var(--mute); font-weight: 600; }
+.byline a { color: var(--mute); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .kicker { color: var(--acc-d); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .78rem; }
 .answer-box { background: var(--pri-bg); border-left: 5px solid var(--pri); padding: 16px 20px; border-radius: 0 var(--radius) var(--radius) 0; margin: 0 0 24px; font-size: 1.04rem; }
 .answer-box strong.label { display: block; color: var(--pri-d); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
@@ -120,6 +122,7 @@ details[open] summary { margin-bottom: 8px; }
 /* footer */
 .site-footer { margin-top: 70px; background: var(--ink); color: #CBD5E1; padding: 44px 0 26px; font-size: .95rem; }
 .site-footer a { color: #E2E8F0; text-decoration: none; }
+.site-footer p a { text-decoration: underline; text-underline-offset: 3px; }
 .site-footer a:hover { color: var(--acc); text-decoration: underline; }
 .foot-grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
 .site-footer h2 { font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; margin: 0 0 10px; }

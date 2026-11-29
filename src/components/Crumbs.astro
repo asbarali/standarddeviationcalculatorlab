@@ -1,6 +1,6 @@
 ---
-const { items } = Astro.props; // [[label, href]]
+const { items, align } = Astro.props; // [[label, href]]; align "read" matches the narrow column
 ---
-<nav class="crumbs wrap" aria-label="Breadcrumb">
+<nav class:list={['crumbs', 'wrap', align === 'read' && 'crumbs-read']} aria-label="Breadcrumb">
   {items.map(([l, h], i) => (<>{i > 0 && ' › '}{h ? <a href={h}>{l}</a> : <span aria-current="page">{l}</span>}</>))}
 </nav>

@@ -7,7 +7,7 @@ const guides = (await getCollection('guides')).filter((g) => g.data.pubDate <= n
 const jsonld = [{ '@type': 'ProfilePage', mainEntity: { '@type': 'Person', '@id': `${SITE.url}/author/matthew-p-wood/#person`, name: SITE.author.name, url: SITE.url + SITE.author.url, worksFor: { '@id': `${SITE.url}/#org` } } }];
 ---
 <Base title="Matthew P. Wood, Author" description="Matthew P. Wood writes and reviews the calculators and guides on Standard Deviation Calculator Lab." path="/author/matthew-p-wood/" jsonld={jsonld}>
-  <Crumbs items={[['Home', '/'], ['Matthew P. Wood', null]]} />
+  <Crumbs items={[['Home', '/'], ['Matthew P. Wood', null]]} align="read" />
   <div class="wrap"><div class="read">
     <h1>Matthew P. Wood</h1>
     <p>Matthew P. Wood writes the guides and reviews the calculators on Standard Deviation Calculator Lab. His focus is clear explanations of basic statistics: standard deviation, averages, spread and standard error, with worked examples you can follow line by line.</p>
