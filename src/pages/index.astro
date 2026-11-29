@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { SITE, SILOS } from '../data/site.js';
+import { TOOLS, toolPath } from '../data/tools.js';
+import { runTool } from '../lib/engine.js';
+import { flowInfographic } from '../lib/visuals.js';
+const guides = (await getCollection('guides')).filter((g) => g.data.pubDate <= new Date()).sort((a, b) => +b.data.pubDate - +a.data.pubDate);
+const sd = TOOLS.find((t) => t.slug === 'standard-deviation-calculator');
+const r = runTool('sd', { data: '4, 8, 6, 5, 3', type: 'sample' });
+const title = 'Standard Deviation Calculator Lab: Free Statistics Calculators';
+const desc = 'Free standard deviation, mean, median, mode, range, IQR and standard error calculators. Every answer comes with the formula, the steps and a picture.';
+const flow = flowInfographic({ title: 'How every calculator here works', input: 'Paste your numbers', method: 'Formula applied step by step', result: 'Answer, working and a graphic' });
+const jsonld = [
+  { '@type': 'WebPage', '@id': `${SITE.url}/#page`, url: SITE.url + '/', name: title, description: desc, isPartOf: { '@id': `${SITE.url}/#website` }, author: { '@type': 'Person', name: SITE.author.name, url: SITE.url + SITE.author.url } },
+  { '@type': 'ItemList', name: 'Statistics calculators', itemListElement: TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.h1, url: SITE.url + toolPath(t) })) },
+];
+---
+<Base title={title} description={desc} path="/" jsonld={jsonld}>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Standard Deviation and Statistics Calculators</h1>
+      <p class="lead">Paste your numbers and get the answer, every step of the working and a picture of what it means. Free, private and built for students, teachers and anyone checking data.</p>
+      <a class="btn big" href={toolPath(sd)}>Open the standard deviation calculator</a>
+    </div>
+  </section>
+  <div class="wrap">
+    <section class="section">
+      <h2>What is standard deviation?</h2>
+      <div class="answer-box"><strong class="label">Quick answer</strong>Standard deviation measures how far values typically sit from the mean. A small value means the numbers are close together and a large value means they are spread out. For 4, 8, 6, 5, 3 the sample standard deviation is 1.9235.</div>
+      <div class="result" set:html={r.visual} />
+      <p><a href={toolPath(sd)}>Try it with your own numbers</a>{guides.some((g) => g.id === 'how-to-find-standard-deviation') && <span> or read how it is worked out in <a href="/guides/how-to-find-standard-deviation/">how to find standard deviation</a></span>}.</p>
+    </section>
+    <section class="section">
+      <h2>Choose a calculator</h2>
+      {Object.entries(SILOS).map(([k, s]) => (
+        <div>
+          <h3><a href={`/${k}/`} style="text-decoration:none">{s.name}</a></h3>
+          <div class="card-grid">
+            {TOOLS.filter((t) => t.silo === k).map((t) => (<a class="card" href={toolPath(t)}><h3>{t.name}</h3><p>{t.desc}</p></a>))}
+          </div>
+        </div>
+      ))}
+    </section>
+    <section class="section">
+      <h2>See the method, not just the number</h2>
+      <p>Each calculator shows the formula, the working line by line and a graphic that makes the result easy to read. Your numbers stay in your browser.</p>
+      <div set:html={flow} />
+    </section>
+    {guides.length > 0 && (
+      <section class="section">
+        <h2>Latest guides</h2>
+        <div class="card-grid">
+          {guides.slice(0, 6).map((g) => (<a class="card" href={`/guides/${g.id}/`}><img src={`/images/guides/${g.id}.png`} alt="" width="1200" height="630" loading="lazy" /><h3>{g.data.title}</h3><p>{g.data.description}</p></a>))}
+        </div>
+        <p><a href="/guides/">See all guides</a></p>
+      </section>
+    )}
+  </div>
+</Base>

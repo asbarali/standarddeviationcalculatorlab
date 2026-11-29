@@ -1,0 +1,30 @@
+---
+import Legal from '../components/Legal.astro';
+---
+<Legal title="Methodology: How the Calculators Work" description="Formulas, rounding rules and the quartile method used by every calculator on Standard Deviation Calculator Lab." path="/methodology/">
+  <p>Every calculator uses the formulas below. They run in your browser, and the same code produces the worked examples printed on each page, so the page text and the live result always agree.</p>
+  <h2>Standard deviation and variance</h2>
+  <ul>
+    <li><strong>Sample (s):</strong> divide the sum of squared differences from the mean by n − 1, then take the square root.</li>
+    <li><strong>Population (σ):</strong> divide the same sum by n, then take the square root.</li>
+    <li><strong>Variance:</strong> the square of the standard deviation.</li>
+  </ul>
+  <h2>Averages and spread</h2>
+  <ul>
+    <li><strong>Median:</strong> the middle value of the sorted list, or the average of the two middle values when n is even.</li>
+    <li><strong>Mode:</strong> every value that ties for the highest count; if no value repeats, there is no mode.</li>
+    <li><strong>Quartiles:</strong> median-of-halves. The data are split at the median and Q1 and Q3 are the medians of the lower and upper halves. When n is odd the median is left out of both halves.</li>
+    <li><strong>Outliers:</strong> values below Q1 − 1.5 × IQR or above Q3 + 1.5 × IQR.</li>
+    <li><strong>Mean absolute deviation:</strong> the average of |x − mean| around the arithmetic mean.</li>
+  </ul>
+  <h2>Advanced measures</h2>
+  <ul>
+    <li><strong>Standard error:</strong> s ÷ √n, using the sample standard deviation.</li>
+    <li><strong>Weighted average:</strong> Σ(w × x) ÷ Σw.</li>
+    <li><strong>Geometric mean:</strong> the exponential of the average of ln x, for positive numbers only.</li>
+  </ul>
+  <h2>Rounding</h2>
+  <p>Calculations use full precision. Headline answers are shown to four decimal places and working values to six, with trailing zeros removed.</p>
+  <h2>Why results can differ from other tools</h2>
+  <p>Spreadsheets and calculators offer several quartile methods (for example inclusive and exclusive). If your IQR differs from another tool, the method is the usual reason. Standard deviation does not have this problem, but make sure both tools use the same sample or population setting.</p>
+</Legal>

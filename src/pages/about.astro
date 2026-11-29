@@ -1,0 +1,19 @@
+---
+import Legal from '../components/Legal.astro';
+import { SITE } from '../data/site.js';
+---
+<Legal title="About Standard Deviation Calculator Lab" description="Who runs Standard Deviation Calculator Lab, what the site covers and how the calculators and guides are made." path="/about/">
+  <p>Standard Deviation Calculator Lab is a free collection of statistics calculators and guides. Every calculator shows its working, not just an answer, so you can learn the method as well as get the number.</p>
+  <h2>What you will find here</h2>
+  <ul>
+    <li><strong>Standard deviation:</strong> sample and population standard deviation, variance and the empirical rule.</li>
+    <li><strong>Averages:</strong> mean, median, mode and range, with the mean, median and mode compared.</li>
+    <li><strong>Spread:</strong> range, interquartile range, mean absolute deviation and outliers.</li>
+    <li><strong>Advanced:</strong> standard error, weighted average and geometric mean.</li>
+    <li><strong>Guides:</strong> short written lessons with worked examples and diagrams for each topic.</li>
+  </ul>
+  <h2>How the site is made</h2>
+  <p>The calculators run in your browser. Your numbers never leave your device. Formulas, rounding and quartile methods are written out on the <a href="/methodology/">methodology page</a>. Content is written and reviewed by <a href={SITE.author.url}>{SITE.author.name}</a> and checked against the rules in our <a href="/editorial-policy/">editorial policy</a>.</p>
+  <h2>Get in touch</h2>
+  <p>Spotted a mistake or want a calculator added? Use the <a href="/contact/">contact page</a>.</p>
+</Legal>

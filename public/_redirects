@@ -1,0 +1,9 @@
+# Cannibalization guards: each calculator keyword has one URL
+/standard-deviation-calculator /standard-deviation/standard-deviation-calculator/ 301
+/standard-deviation-calculator/ /standard-deviation/standard-deviation-calculator/ 301
+/mean-median-mode-calculator /averages/mean-median-mode-range-calculator/ 301
+/mean-median-mode-calculator/ /averages/mean-median-mode-range-calculator/ 301
+/iqr-calculator /spread/interquartile-range-calculator/ 301
+/iqr-calculator/ /spread/interquartile-range-calculator/ 301
+/sitemap-index.xml /sitemap.xml 301
+/author/john-j-porche/ /author/matthew-p-wood/ 301

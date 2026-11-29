@@ -1,0 +1,31 @@
+---
+import Legal from '../components/Legal.astro';
+import { SITE } from '../data/site.js';
+---
+<Legal title="Privacy Policy" description="What data Standard Deviation Calculator Lab collects, how it is used and your choices." path="/privacy/">
+  <p>We keep data collection to a minimum. This page explains what happens when you use standarddeviationcalculatorlab.com.</p>
+  <h2>Calculator inputs</h2>
+  <p>The numbers you type into a calculator are processed in your browser. They are not sent to our servers or stored.</p>
+  <h2>Contact form</h2>
+  <p>If you send a message through the contact form, we receive your name, email address and message so that we can reply. The form is delivered by the service Web3Forms, which passes it to our inbox. We use this information only to answer you and do not sell it.</p>
+  <h2>Server logs and hosting</h2>
+  <p>The site is hosted on Cloudflare. Like most hosts, Cloudflare processes technical data such as your IP address and browser type to deliver pages securely and block abuse. See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>.</p>
+  <h2>Cookies, advertising and analytics</h2>
+  <p>The site itself does not set tracking cookies and we do not run our own analytics. We may show advertising from Google AdSense and other third-party ad partners, and those partners may use cookies as described below.</p>
+  <h3>Google advertising and cookies</h3>
+  <ul>
+    <li>Google is a third-party vendor that uses cookies to serve ads on this site.</li>
+    <li>Google's use of advertising cookies, including the DoubleClick/DART cookie, enables it and its partners to serve ads to visitors based on their visit to this site and other sites on the internet.</li>
+    <li>You can opt out of personalised advertising from Google by visiting <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>.</li>
+    <li>You can opt out of the use of third-party vendor cookies for personalised advertising by visiting <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>.</li>
+    <li>Other third-party vendors and ad networks may also use cookies to serve ads on this site. We do not control their cookies, and you can usually block or delete cookies in your browser settings.</li>
+  </ul>
+  <p>Where the law requires it, we will ask for your consent before ad cookies are used.</p>
+  <h2>Your rights</h2>
+  <p>You can ask what personal data we hold about you (for example, an email you sent us), ask us to correct it, or ask us to delete it. Contact us at <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
+  <h2>Children</h2>
+  <p>The site is suitable for students, but we do not knowingly collect personal data from children. Children should use the contact form only with a parent or guardian.</p>
+  <h2>Changes</h2>
+  <p>We may update this policy. The date above shows the latest change.</p>
+  <p class="note">This policy is a plain-language summary written for a small static website. It is not legal advice.</p>
+</Legal>
