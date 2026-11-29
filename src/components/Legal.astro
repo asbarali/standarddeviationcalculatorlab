@@ -7,7 +7,7 @@ const fmt = new Date(updated).toLocaleDateString('en-US', { year: 'numeric', mon
 const jsonld = [{ '@type': 'WebPage', name: title, url: SITE.url + path, description }];
 ---
 <Base title={title} description={description} path={path} jsonld={jsonld}>
-  <Crumbs items={[['Home', '/'], [title, null]]} />
+  <Crumbs items={[['Home', '/'], [title, null]]} align="read" />
   <div class="wrap">
     <div class="read">
       <h1>{title}</h1>
