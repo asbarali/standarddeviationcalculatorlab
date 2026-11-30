@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import { getCollection } from 'astro:content';
 import { SITE, SILOS } from '../../data/site.js';
+import GuideImage from '../../components/GuideImage.astro';
 const all = (await getCollection('guides')).filter((g) => g.data.pubDate <= new Date()).sort((a, b) => +b.data.pubDate - +a.data.pubDate);
 const title = 'Statistics Guides: Standard Deviation, Mean, Median and More';
 const desc = 'Plain-English statistics guides with worked examples and diagrams: standard deviation, mean, median, mode, range, IQR and standard error.';
@@ -18,7 +19,7 @@ const desc = 'Plain-English statistics guides with worked examples and diagrams:
         <section class="section">
           <h2><a href={`/${k}/`} style="text-decoration:none">{s.name}</a></h2>
           <div class="card-grid">
-            {list.map((g) => (<a class="card" href={`/guides/${g.id}/`}><img src={`/images/guides/${g.id}.png`} alt="" width="1200" height="630" loading="lazy" /><h3>{g.data.title}</h3><p>{g.data.description}</p></a>))}
+            {list.map((g) => (<a class="card" href={`/guides/${g.id}/`}><GuideImage id={g.id} alt={g.data.title} /><h3>{g.data.title}</h3><p>{g.data.description}</p></a>))}
           </div>
         </section>
       ) : null;

@@ -3,3 +3,7 @@ dist
 .astro
 .env
 .DS_Store
+# Width variants from scripts/responsive-guides.mjs. Source PNGs stay tracked.
+public/images/guides/*.avif
+public/images/guides/*.webp
+public/images/guides/.variants.json

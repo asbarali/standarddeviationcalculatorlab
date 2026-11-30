@@ -78,4 +78,6 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md'))) {
   await og(`images/guides/${id}.png`, { title: get('h1') || get('title'), kicker: get('kicker'), motif: get('motif') });
   n++;
 }
+const { generateGuideVariants } = await import('./responsive-guides.mjs');
+await generateGuideVariants();
 console.log('assets ok; guide images:', n);

@@ -4,6 +4,7 @@ import Crumbs from '../../components/Crumbs.astro';
 import { getCollection } from 'astro:content';
 import { SITE, SILOS } from '../../data/site.js';
 import { TOOLS, toolPath } from '../../data/tools.js';
+import GuideImage from '../../components/GuideImage.astro';
 export function getStaticPaths() { return Object.keys(SILOS).map((silo) => ({ params: { silo } })); }
 const { silo } = Astro.params;
 const s = SILOS[silo];
@@ -27,7 +28,7 @@ const jsonld = [{ '@type': 'CollectionPage', name: s.title, description: s.desc,
       <h2>Guides</h2>
       {guides.length === 0 ? <p>New guides are published every day. Check back soon.</p> : (
         <div class="card-grid">
-          {guides.map((g) => (<a class="card" href={`/guides/${g.id}/`}><img src={`/images/guides/${g.id}.png`} alt="" width="1200" height="630" loading="lazy" /><h3>{g.data.title}</h3><p>{g.data.description}</p></a>))}
+          {guides.map((g) => (<a class="card" href={`/guides/${g.id}/`}><GuideImage id={g.id} alt={g.data.title} /><h3>{g.data.title}</h3><p>{g.data.description}</p></a>))}
         </div>
       )}
     </section>
