@@ -6,6 +6,7 @@ import { render, getCollection } from 'astro:content';
 import { SITE, SILOS } from '../data/site.js';
 import { TOOLS, toolBySlug, toolPath } from '../data/tools.js';
 import { guideInfographic } from '../lib/visuals.js';
+import GuideImage from './GuideImage.astro';
 const { guide } = Astro.props;
 const d = guide.data;
 const { Content, headings } = await render(guide);
@@ -32,7 +33,7 @@ const jsonld = [
       <p class="kicker"><a href={`/${d.silo}/`} style="text-decoration:none;color:inherit">{d.kicker}</a></p>
       <h1>{d.h1 || d.title}</h1>
       <Byline published={d.pubDate} updated={modified} />
-      <img class="featured" src={img} width="1200" height="630" alt={`${d.h1 || d.title} - featured image`} fetchpriority="high" />
+      <GuideImage id={guide.id} alt={`${d.h1 || d.title} - featured image`} variant="featured" />
       <div class="answer-box"><strong class="label">Quick answer</strong>{d.answer}</div>
       {toc.length > 2 && (
         <nav class="toc" aria-label="Table of contents"><strong>In this guide</strong><ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>
@@ -58,7 +59,7 @@ const jsonld = [
         <section class="section">
           <h2>Keep learning</h2>
           <div class="card-grid">
-            {rel.map((g) => (<a class="card" href={`/guides/${g.id}/`}><img src={`/images/guides/${g.id}.png`} alt="" width="1200" height="630" loading="lazy" /><h3>{g.data.title}</h3></a>))}
+            {rel.map((g) => (<a class="card" href={`/guides/${g.id}/`}><GuideImage id={g.id} alt={g.data.title} /><h3>{g.data.title}</h3></a>))}
           </div>
         </section>
       )}

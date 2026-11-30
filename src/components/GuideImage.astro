@@ -1,0 +1,20 @@
+---
+import { CARD_SIZES, FEATURED_SIZES, guideSrcset } from '../lib/guide-images.js';
+const { id, alt, variant = 'card' } = Astro.props;
+const featured = variant === 'featured';
+const sizes = featured ? FEATURED_SIZES : CARD_SIZES;
+---
+<picture class:list={[featured && 'featured-frame']}>
+  <source type="image/avif" srcset={guideSrcset(id, 'avif')} sizes={sizes} />
+  <source type="image/webp" srcset={guideSrcset(id, 'webp')} sizes={sizes} />
+  <img
+    class={featured ? 'featured' : undefined}
+    src={`/images/guides/${id}.png`}
+    alt={alt}
+    width="1200"
+    height="630"
+    loading={featured ? undefined : 'lazy'}
+    fetchpriority={featured ? 'high' : undefined}
+    decoding={featured ? undefined : 'async'}
+  />
+</picture>

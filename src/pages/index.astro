@@ -5,6 +5,7 @@ import { SITE, SILOS } from '../data/site.js';
 import { TOOLS, toolPath } from '../data/tools.js';
 import { runTool } from '../lib/engine.js';
 import { flowInfographic } from '../lib/visuals.js';
+import GuideImage from '../components/GuideImage.astro';
 const guides = (await getCollection('guides')).filter((g) => g.data.pubDate <= new Date()).sort((a, b) => +b.data.pubDate - +a.data.pubDate);
 const sd = TOOLS.find((t) => t.slug === 'standard-deviation-calculator');
 const r = runTool('sd', { data: '4, 8, 6, 5, 3', type: 'sample' });
@@ -51,7 +52,7 @@ const jsonld = [
       <section class="section">
         <h2>Latest guides</h2>
         <div class="card-grid">
-          {guides.slice(0, 6).map((g) => (<a class="card" href={`/guides/${g.id}/`}><img src={`/images/guides/${g.id}.png`} alt="" width="1200" height="630" loading="lazy" /><h3>{g.data.title}</h3><p>{g.data.description}</p></a>))}
+          {guides.slice(0, 6).map((g) => (<a class="card" href={`/guides/${g.id}/`}><GuideImage id={g.id} alt={g.data.title} /><h3>{g.data.title}</h3><p>{g.data.description}</p></a>))}
         </div>
         <p><a href="/guides/">See all guides</a></p>
       </section>

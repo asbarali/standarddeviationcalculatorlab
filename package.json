@@ -5,13 +5,16 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
+    "predev": "node scripts/responsive-guides.mjs",
     "build": "astro build",
+    "prebuild": "node scripts/responsive-guides.mjs",
     "postbuild": "node scripts/post-build.mjs",
     "preview": "astro preview",
     "verify": "node scripts/verify.mjs"
   },
   "dependencies": {
-    "astro": "^5.0.0"
+    "astro": "^5.0.0",
+    "sharp": "^0.34.5"
   },
   "engines": {
     "node": ">=20"
