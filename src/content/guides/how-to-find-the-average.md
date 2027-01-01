@@ -1,6 +1,6 @@
 ---
-title: "How to Find the Average of Numbers (Step by Step)"
-description: "A beginner-friendly, step-by-step way to find the average of a list of numbers, two numbers, percentages and per-unit values like speed."
+title: "How to Find the Average of Numbers: Formula + Examples"
+description: "How to find the average of numbers: add them up and divide by how many there are. Worked examples for lists, two numbers and decimals, plus a free calculator."
 silo: "averages"
 pubDate: "2026-11-29T14:00:00+05:00"
 motif: "dots"

@@ -14,7 +14,7 @@ related: ["how-to-find-the-range", "range-vs-iqr-vs-standard-deviation", "how-to
 
 ## Definition and formula
 
-The range measures the distance between the two ends of the data: **Range = maximum − minimum**. It uses the same units as the data. A range of 5 kg means the heaviest and lightest items differ by 5 kg.
+The range measures the distance between the two ends of the data: **Range = maximum − minimum**. It uses the same units as the data. A range of 5 kg means the heaviest and lightest items differ by 5 kg. For the steps with more lists, including negatives and decimals, see [how to find the range](/guides/how-to-find-the-range/).
 
 ## Example 1: exam marks
 

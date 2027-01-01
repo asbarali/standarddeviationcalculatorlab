@@ -1,6 +1,6 @@
 ---
 title: "What Is the Mode of a Data Set? Definition and Examples"
-description: "What is the mode of a data set? A definition of the most frequent value with unimodal, bimodal and multimodal examples and categorical data."
+description: "What is the mode of a data set? The mode is the value that appears most often. See examples with one mode, two modes, no mode and words, plus how to find it."
 silo: "averages"
 pubDate: "2026-12-04T18:20:00+05:00"
 motif: "dots"

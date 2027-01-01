@@ -1,5 +1,5 @@
 ---
-title: "Standard Deviation Table Method: How to Get It in a Table"
+title: "Standard Deviation Table: Calculate SD Step by Step"
 description: "Use a simple three-column table to find standard deviation: value, deviation and squared deviation. Full worked example."
 silo: "standard-deviation"
 pubDate: "2026-11-29T14:00:00+05:00"
