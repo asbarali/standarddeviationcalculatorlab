@@ -1,5 +1,5 @@
 ---
-title: "Relative Standard Deviation (Coefficient of Variation) Explained"
+title: "Relative Standard Deviation (Coefficient of Variation)"
 description: "Relative standard deviation (RSD) or coefficient of variation divides the standard deviation by the mean. Formula, example and interpretation."
 silo: "advanced"
 pubDate: "2026-12-09T07:58:00+05:00"

@@ -1,5 +1,5 @@
 ---
-title: "Mean vs Median vs Mode: Differences and When to Use Each"
+title: "Mode vs Median vs Mean: Differences and When to Use Each"
 description: "Mean, median and mode compared: how each is calculated, how outliers affect them and which one to choose for your data."
 silo: "averages"
 pubDate: "2026-11-29T14:00:00+05:00"

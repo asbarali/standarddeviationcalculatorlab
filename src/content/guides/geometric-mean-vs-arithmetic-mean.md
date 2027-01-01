@@ -14,10 +14,11 @@ related: ["how-to-find-the-mean", "mean-formula", "how-to-calculate-a-weighted-a
 
 ## The two formulas
 
-| Mean | Formula |
-| --- | --- |
-| Arithmetic mean | (x₁ + x₂ + … + xₙ) ÷ n |
-| Geometric mean | (x₁ × x₂ × … × xₙ)^(1/n) |
+| | Arithmetic mean | Geometric mean |
+| --- | --- | --- |
+| Formula | (x₁ + x₂ + … + xₙ) ÷ n | (x₁ × x₂ × … × xₙ)^(1/n) |
+| How it is found | Add the values, then divide by n | Multiply the values, then take the nth root |
+| Use it for | Heights, scores, prices | Growth rates, returns, ratios |
 
 ## A simple example: 4 and 9
 

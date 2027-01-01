@@ -6,7 +6,7 @@ const DATA_HINT = 'Type or paste numbers separated by commas, spaces or new line
 export const TOOLS = [
   {
     slug: 'standard-deviation-calculator', silo: 'standard-deviation', kind: 'sd', name: 'Standard Deviation Calculator', motif: 'bell',
-    title: 'Standard Deviation Calculator with Steps (Sample & Population)',
+    title: 'Standard Deviation Calculator - Free, with Steps',
     h1: 'Standard Deviation Calculator',
     desc: 'Free standard deviation calculator. Paste your numbers to get the sample or population standard deviation, mean, variance and every step of the working.',
     answer: 'To find standard deviation, work out the mean, subtract it from every value and square each difference, add the squares, divide by n − 1 (sample) or n (population), then take the square root. For 4, 8, 6, 5, 3 the sample standard deviation is 1.9235.',

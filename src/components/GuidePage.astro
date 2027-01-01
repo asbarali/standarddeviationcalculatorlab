@@ -20,6 +20,10 @@ const toc = headings.filter((h) => h.depth === 2);
 const crumbs = [['Home', '/'], ['Guides', '/guides/'], [silo.name, `/${d.silo}/`], [d.h1 || d.title, null]];
 const img = `/images/guides/${guide.id}.png`;
 const modified = d.updated || d.pubDate;
+const authorParts = SITE.author.name.split(/\s+/).filter((part) => /[A-Za-z]/.test(part));
+const authorInitials = (authorParts.length >= 2
+  ? authorParts[0][0] + authorParts[authorParts.length - 1][0]
+  : (authorParts[0] || '').slice(0, 2)).toUpperCase();
 const jsonld = [
   { '@type': 'Article', '@id': `${SITE.url}${path}#article`, headline: d.h1 || d.title, description: d.description, image: [`${SITE.url}${img}`], datePublished: d.pubDate.toISOString(), dateModified: modified.toISOString(), mainEntityOfPage: `${SITE.url}${path}`, author: { '@type': 'Person', name: SITE.author.name, url: SITE.url + SITE.author.url }, publisher: { '@id': `${SITE.url}/#org` } },
   ...(d.faqs.length ? [{ '@type': 'FAQPage', mainEntity: d.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
@@ -64,7 +68,7 @@ const jsonld = [
         </section>
       )}
       <div class="author-box">
-        <div class="av" aria-hidden="true">JP</div>
+        <div class="av" aria-hidden="true">{authorInitials}</div>
         <div><strong><a href={SITE.author.url}>{SITE.author.name}</a></strong><br /><span class="muted">Writes and checks the worked examples and formulas on this site. <a href="/editorial-policy/">See how we check our work</a>.</span></div>
       </div>
     </div>

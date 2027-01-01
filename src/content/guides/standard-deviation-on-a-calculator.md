@@ -1,5 +1,5 @@
 ---
-title: "How to Find Standard Deviation on a Calculator (Scientific or Basic)"
+title: "How to Find Standard Deviation on a Calculator"
 description: "Find standard deviation on a scientific calculator using STAT mode, or on a basic calculator with a simple memory method."
 silo: "standard-deviation"
 pubDate: "2026-12-04T09:52:00+05:00"

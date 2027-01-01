@@ -1,5 +1,5 @@
 ---
-title: "2 Standard Deviations: The 68-95-99.7 Rule Explained"
+title: "2 Standard Deviations from the Mean (68-95-99.7 Rule)"
 description: "What do 2 standard deviations mean? Learn the 68-95-99.7 empirical rule, how to find the range two SDs from the mean and worked examples."
 silo: "standard-deviation"
 pubDate: "2026-12-03T11:06:00+05:00"

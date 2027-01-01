@@ -1,5 +1,5 @@
 ---
-title: "How to Find Standard Deviation Step by Step (Formula + Examples)"
+title: "How to Find Standard Deviation: Formula + Examples"
 description: "Learn how to find standard deviation in 5 steps with the formula, a full worked example and the difference between sample and population."
 silo: "standard-deviation"
 pubDate: "2026-11-29T14:00:00+05:00"

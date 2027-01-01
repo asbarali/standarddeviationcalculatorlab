@@ -1,5 +1,5 @@
 ---
-title: "Mean Formula: Sample Mean, Population Mean and Weighted"
+title: "Mean Formula: How to Find the Mean (Sample & Population)"
 description: "The mean formula is the sum of the values divided by the count. Learn the notation x̄ and μ, the frequency-table version and examples."
 silo: "averages"
 pubDate: "2026-12-01T10:40:00+05:00"
